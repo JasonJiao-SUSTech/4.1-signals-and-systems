@@ -1,0 +1,4 @@
+slot 1: max   23.27 at t = 0.348, min   -7.78 at t = 0.405
+slot 2: max    7.78 at t = 0.905, min  -23.28 at t = 0.848
+slot 3: max    7.78 at t = 1.405, min  -23.27 at t = 1.348
+slot 4: max    1.43 at t = 1.500, min   -0.63 at t = 1.542

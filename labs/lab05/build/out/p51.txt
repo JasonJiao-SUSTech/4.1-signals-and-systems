@@ -1,0 +1,2 @@
+C_01_01(1).wav: fs=16000, N=52215, b_len=3001, rms(noise)=0.5776, rms(ssn)=0.1007, maxPxx=1.144e-05, fpeak=344 Hz
+C_01_02(1).wav: fs=16000, N=29636, b_len=3001, rms(noise)=0.5766, rms(ssn)=0.1442, maxPxx=5.458e-06, fpeak=719 Hz

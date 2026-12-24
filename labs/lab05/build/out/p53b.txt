@@ -1,0 +1,2 @@
+speech 1: max=[0.1318 0.1117] std=[0.0307 0.0302] maxdiff=0.0374 corr=0.9697
+speech 2: max=[0.1197 0.1156] std=[0.0288 0.0284] maxdiff=0.0591 corr=0.9593
